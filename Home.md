@@ -11,7 +11,7 @@ df.index=pd.to_datetime(df.index,format='%Y-%m-%d')
 close= df.close
 #每天的股价变动百分率
 ret=df.p_change/100
- # 调用talib计算MACD指标
+# 调用talib计算MACD指标
 df['DIFF'],df['DEA'],df['MACD'] = talib.MACD(np.array(close),
                             fastperiod=12, slowperiod=26, signalperiod=9)
 
